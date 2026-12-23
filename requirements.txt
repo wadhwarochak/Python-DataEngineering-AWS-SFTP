@@ -1,0 +1,7 @@
+boto3
+paramiko
+pandas
+pyarrow
+pyyaml
+python-dotenv
+pytest

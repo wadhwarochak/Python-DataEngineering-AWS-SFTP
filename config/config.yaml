@@ -1,0 +1,26 @@
+project:
+  name: Python-DataEngineering-AWS-SFTP
+  environment: dev
+
+sftp:
+  host: ""
+  port: 22
+  username: ""
+  remote_directory: "/incoming"
+
+aws:
+  region: ap-south-1
+  bucket: ""
+
+storage:
+  landing_prefix: landing/
+  raw_prefix: raw/
+  manifest_prefix: raw/manifests/
+
+processing:
+  source_format: csv
+  target_format: orc
+  partition_columns:
+    - year
+    - month
+    - day
